@@ -1,0 +1,11 @@
+usernames:
+  admin:
+    email: admin@ci-briefing.local
+    name: Administrator
+    password: $2b$12$KIXVJbTkLdGSwxvjH5XVxuY8yN/2bX0G.WUJHq3eTiYg6ZxjDlLsC
+    role: admin
+  nisha04:
+    email: nishachowdary1104@gmail.com
+    name: Nisha
+    password: $2b$12$TKHf.y8vzcQ3bd.9Mh4FEONRHjKcXPcob2.geQdS0fGkXYxRxOlBe
+    role: user
